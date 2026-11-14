@@ -24,33 +24,13 @@ dev_dependencies:
 flutter:
   # uses-material-design: true
   fonts:
+    # Only the regular font is declared: Flutter bundles every font a package
+    # declares, and its icon tree shaker only shrinks fonts with icons in use,
+    # so the six stroke-weight fonts (~3 MB) shipped whole in every app.
+    # The weight libraries (lucide_icons_weights.dart) need them declared again.
     - family: Lucide
       fonts:
         - asset: assets/lucide.ttf
-    - family: Lucide100
-      fonts:
-        - asset: assets/build_font/LucideVariable-w100.ttf
-          weight: 100
-    - family: Lucide200
-      fonts:
-        - asset: assets/build_font/LucideVariable-w200.ttf
-          weight: 200
-    - family: Lucide300
-      fonts:
-        - asset: assets/build_font/LucideVariable-w300.ttf
-          weight: 300
-    - family: Lucide400
-      fonts:
-        - asset: assets/build_font/LucideVariable-w400.ttf
-          weight: 400
-    - family: Lucide500
-      fonts:
-        - asset: assets/build_font/LucideVariable-w500.ttf
-          weight: 500
-    - family: Lucide600
-      fonts:
-        - asset: assets/build_font/LucideVariable-w600.ttf
-          weight: 600
     # - family: Lucide700
     #   fonts:
     #     - asset: assets/build_font/LucideVariable-w700.ttf
